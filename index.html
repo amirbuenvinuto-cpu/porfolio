@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amir - IT Portfolio</title>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Boxicons -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+      <script src="script.js"></script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="header" id="header">
+    <a class="logo">AMIR'S PORTFOLIO</a>
+    <nav class="navbar" id="navbar">
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#education">EDUCATION</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#achievements">ACHIEVEMENTS</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+    <div class="hamburger" id="hamburger">
+        <i class='bx bx-menu'></i>
+    </div>
+</header>
+
+<!-- HOME SECTION -->
+<section class="home" id="home">
+    <div class="home-content">
+        <div class="profile-image-container">
+            <img src="3.png" alt="Amir" class="profile-image">
+            <div class="profile-ring"></div>
+        </div>
+        <h1>Hi, I'm <span>AMIR</span></h1>
+        <h3>FRONTEND DEVELOPER</h3>
+        <p>Information Technology student passionate about web development, chess, swimming, and emergency medical response. Building modern web solutions while pursuing excellence in technology.</p>
+        
+        <div class="home-buttons">
+            <a href="#contact" class="btn btn-primary">
+                Get In Touch <i class="fas fa-paper-plane"></i>
+            </a>
+            <a href="#projects" class="btn btn-secondary">
+                View Projects <i class="fas fa-code"></i>
+            </a>
+        </div>
+
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/your-profile" target="_blank" class="social-link" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/YOUR-USERNAME" target="_blank" class="social-link" title="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="mailto:your.email@example.com" class="social-link" title="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
+            <a href="#" class="social-link" title="Facebook">
+                <i class="fab fa-facebook"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+    <div class="about-container">
+        <div class="about-img">
+            <img src="3.png" alt="Amir">
+        </div>
+        <div class="about-content">
+            <h2>About <span>Me</span></h2>
+            
+            <h3>Personal Background</h3>
+            <p>I'm Amir, an Information Technology student with a diverse background in sports, emergency response, and technology. As a four-time chess champion and Bicol Meet medalist swimmer, I've learned the value of strategic thinking and discipline. I'm also a certified Emergency Medical Responder (EMR), combining my technical skills with a passion for helping others.</p>
+            
+            <h3>Career Goals</h3>
+            <p>My goal is to become a full-stack developer specializing in creating innovative web applications that solve real-world problems. I aim to leverage my unique background in emergency response and sports to bring a different perspective to software development, focusing on user-centric design and reliability.</p>
+            
+            <h3>Areas of Interest</h3>
+            <p>Web Development (Frontend & Backend), System Development, User Interface Design, Mobile App Development, Emergency Technology Solutions, and Health Tech Applications.</p>
+
+            <div class="linkedin-section">
+                <h3>Connect With Me</h3>
+                <a href="https://www.linkedin.com/in/your-profile" target="_blank" class="linkedin-btn">
+                    <i class="fab fa-linkedin"></i> View LinkedIn Profile
+                </a>
+            </div>
+
+            <div class="stats-container">
+                <div class="stat-card">
+                    <i class="fas fa-code"></i>
+                    <h4 id="projectCount">0</h4>
+                    <p>Projects Completed</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-star"></i>
+                    <h4 id="githubStars">0</h4>
+                    <p>GitHub Stars</p>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-book"></i>
+                    <h4 id="repoCount">0</h4>
+                    <p>Repositories</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- EDUCATION SECTION -->
+<section class="education" id="education">
+    <h2 class="section-title">Education <span>Background</span></h2>
+    <div class="edu-container">
+        <div class="edu-box">
+            <img src="elem.png" alt="Elementary School">
+            <h3>Elementary</h3>
+            <p>Mercedes Elementary School</p>
+            <p>Foundation of my academic journey</p>
+        </div>
+        <div class="edu-box">
+            <img src="babaero.png" alt="High School">
+            <h3>Secondary</h3>
+            <p>San Roque National High School</p>
+            <p>Developed my interest in technology</p>
+        </div>
+        <div class="edu-box">
+            <img src="mama.png" alt="Senior High">
+            <h3>Senior High</h3>
+            <p>Northhills College of Asia</p>
+            <p>Prepared for college IT program</p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS SECTION -->
+<section class="skills" id="skills">
+    <h2 class="section-title">My <span>Skills</span></h2>
+    <div class="skills-container">
+        <div class="skill-box">
+            <i class='bx bxl-java'></i>
+            <h3>Java Development</h3>
+            <p>Java systems & applications development</p>
+        </div>
+        <div class="skill-box">
+            <i class='bx bx-desktop'></i>
+            <h3>System Development</h3>
+            <p>Full system design and architecture</p>
+        </div>
+        <div class="skill-box">
+            <i class='bx bx-code-alt'></i>
+            <h3>Web Development</h3>
+            <p>HTML, CSS, JavaScript, React</p>
+        </div>
+        <div class="skill-box">
+            <i class='bx bxl-javascript'></i>
+            <h3>JavaScript</h3>
+            <p>Modern ES6+ and frameworks</p>
+        </div>
+        <div class="skill-box">
+            <i class='bx bxl-python'></i>
+            <h3>Python</h3>
+            <p>Backend development and scripting</p>
+        </div>
+        <div class="skill-box">
+            <i class='bx bx-data'></i>
+            <h3>Database</h3>
+            <p>MySQL, MongoDB, Firebase</p>
+        </div>
+        <div class="skill-box">
+            <i class='bx bx-book'></i>
+            <h3>Bookkeeping</h3>
+            <p>Accounting and financial management</p>
+        </div>
+        <div class="skill-box">
+            <i class='bx bx-plus-medical'></i>
+            <h3>Emergency Medical Response</h3>
+            <p>Certified EMR and First Aid</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECTS SECTION -->
+<section class="projects" id="projects">
+    <h2 class="section-title">My <span>Projects</span></h2>
+    <p class="section-subtitle">Here are some of my recent works and GitHub repositories</p>
+    
+    <!-- GitHub Projects will be loaded here -->
+    <div id="githubProjects" class="projects-grid">
+        <div class="loading">Loading GitHub projects...</div>
+    </div>
+</section>
+
+<!-- ACHIEVEMENTS SECTION -->
+<section class="achievements" id="achievements">
+    <h2 class="section-title">My <span>Achievements</span></h2>
+    <p class="section-subtitle">Chess championships, swimming medals, certifications, and more</p>
+    <div class="achievement-gallery">
+        <img src="ach1.jpg" alt="Achievement 1">
+        <img src="ach2.jpg" alt="Achievement 2">
+        <img src="ach3.jpg" alt="Achievement 3">
+        <img src="ach4.jpg" alt="Achievement 4">
+        <img src="ach5.jpg" alt="Achievement 5">
+        <img src="ach6.jpg" alt="Achievement 6">
+        <img src="ach7.jpg" alt="Achievement 7">
+        <img src="ach8.jpg" alt="Achievement 8">
+        <img src="ach9.jpg" alt="Achievement 9">
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+    <h2 class="section-title">Get In <span>Touch</span></h2>
+    <p class="section-subtitle">Feel free to reach out for collaborations or opportunities</p>
+    
+    <div class="contact-content">
+        <div class="contact-info">
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <div>
+                    <h4>Email</h4>
+                    <p>your.email@example.com</p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <div>
+                    <h4>Phone</h4>
+                    <p>+63 XXX XXX XXXX</p>
+                </div>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <div>
+                    <h4>Location</h4>
+                    <p>Bicol Region, Philippines</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Contact Form (Transaction Feature 1) -->
+        <div class="contact-form-container">
+            <form id="contactForm" class="contact-form">
+                <div class="form-group">
+                    <label for="name">Full Name *</label>
+                    <input type="text" id="name" name="name" required>
+                    <span class="error-message" id="nameError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject *</label>
+                    <input type="text" id="subject" name="subject" required>
+                    <span class="error-message" id="subjectError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                    <span class="error-message" id="messageError"></span>
+                </div>
+                <button type="submit" class="btn btn-primary" id="submitBtn">
+                    <span>Send Message</span>
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+                <div id="formResponse" class="form-response"></div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Testimonial Form (Transaction Feature 2) -->
+    <div class="testimonial-section">
+        <h3>Leave a Testimonial</h3>
+        <p>Worked with me? Share your experience!</p>
+        <form id="testimonialForm" class="testimonial-form">
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="testimonialName">Your Name *</label>
+                    <input type="text" id="testimonialName" name="testimonialName" required>
+                    <span class="error-message" id="testimonialNameError"></span>
+                </div>
+                <div class="form-group">
+                    <label for="testimonialRole">Your Role/Position *</label>
+                    <input type="text" id="testimonialRole" name="testimonialRole" required>
+                    <span class="error-message" id="testimonialRoleError"></span>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="testimonialRating">Rating *</label>
+                <div class="star-rating" id="starRating">
+                    <i class="far fa-star" data-rating="1"></i>
+                    <i class="far fa-star" data-rating="2"></i>
+                    <i class="far fa-star" data-rating="3"></i>
+                    <i class="far fa-star" data-rating="4"></i>
+                    <i class="far fa-star" data-rating="5"></i>
+                </div>
+                <input type="hidden" id="testimonialRating" name="testimonialRating" value="0">
+                <span class="error-message" id="testimonialRatingError"></span>
+            </div>
+            <div class="form-group">
+                <label for="testimonialMessage">Your Testimonial *</label>
+                <textarea id="testimonialMessage" name="testimonialMessage" rows="4" required></textarea>
+                <span class="error-message" id="testimonialMessageError"></span>
+            </div>
+            <button type="submit" class="btn btn-secondary" id="testimonialSubmitBtn">
+                <span>Submit Testimonial</span>
+                <i class="fas fa-check"></i>
+            </button>
+            <div id="testimonialResponse" class="form-response"></div>
+        </form>
+    </div>
+
+    <!-- Testimonials Display -->
+    <div class="testimonials-display" id="testimonialsDisplay">
+        <h3>What People Say</h3>
+        <div class="testimonials-grid" id="testimonialsGrid">
+            <!-- Testimonials will be loaded here dynamically -->
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-section">
+            <h4>About This Portfolio</h4>
+            <p>Built with HTML, CSS, and JavaScript. Integrated with GitHub API, EmailJS, and LocalStorage for a complete portfolio experience.</p>
+        </div>
+        <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#achievements">Achievements</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h4>Connect</h4>
+            <div class="footer-social">
+                <a href="https://www.linkedin.com/in/your-profile" target="_blank"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/YOUR-USERNAME" target="_blank"><i class="fab fa-github"></i></a>
+                <a href="mailto:your.email@example.com"><i class="fas fa-envelope"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Amir. All rights reserved. | IT Portfolio Project</p>
+    </div>
+</footer>
+
+<!-- JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
